@@ -18,29 +18,6 @@ body {
     padding: 10px;
 }
 
-.navigation {
-border: 3px solid #FF5EAF;
- padding: 10px;
- margin: 30px;
- width: 276px;
- max-width: 100%;
- height: 323px;
- background-color: #FF89C4;
-}
-
-nav a {
-  text-decoration: none;
-  font-size: 40px;
-  color: #FF3D9E;
-}
-
-nav ul {
-  list-style: none;
-  text-decoration: none;
-  font-size: 30px;
-  color: #FF3D9E;
-}
-
 .diaryhold {
 display: flex;
 align-items: center;
