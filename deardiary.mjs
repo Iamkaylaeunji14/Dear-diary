@@ -23,6 +23,11 @@ const diaryEntries = [
     },
 ];
 
+{
+    date: "Dec 27th, 2026",
+    text: "It's winter break! I've been having a great time chilling and working on hack club stuff. Not very excited for school to start up again but I'll enjoy it while it lasts!"
+},
+
 let currentPage = 0;
 
 const date = document.getElementById("date");
